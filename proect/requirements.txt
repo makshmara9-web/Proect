@@ -3,3 +3,7 @@ pandas
 numpy
 requests
 sklearn
+scikit-learn
+seaborn 
+matplotlib
+plotly 
